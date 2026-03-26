@@ -19,5 +19,8 @@ qdrant_data/
 .Spotlight-V100
 .Trashes
 ehthumbs.db
-Thumbs.dbllm_explanation.md
+Thumbs.db
+
+# Ignored documentation
+llm_explanation.md
 README_old.md
